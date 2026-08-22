@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+logs/
+release/
+versions/*/.gradle/
+versions/*/build/
+versions/*/run/
+versions/*/logs/
+versions/*/release/
+*.log
+*.hprof
+

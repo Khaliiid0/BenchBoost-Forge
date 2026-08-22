@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible BenchBoost problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please test without another FastWorkbench/FastBench-style crafting cache installed.
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+    validations:
+      required: true
+  - type: input
+    id: forge
+    attributes:
+      label: Forge version
+    validations:
+      required: true
+  - type: input
+    id: benchboost
+    attributes:
+      label: BenchBoost version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the crafting menu and recipe involved.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Minimal mod list
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log link
+      description: Upload the complete latest.log to a paste service and link it here.
+    validations:
+      required: true

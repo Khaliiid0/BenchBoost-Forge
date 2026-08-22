@@ -1,0 +1,16 @@
+BenchBoost
+Copyright (c) 2026 Khalid Zaroual and BenchBoost contributors
+
+BenchBoost is an independent, unofficial Forge crafting-performance mod.
+It is not affiliated with or endorsed by Shadows_of_Fire, FastWorkbench,
+Minecraft Forge, Mojang Studios, CurseForge, or Modrinth.
+
+BenchBoost contains code derived from FastWorkbench:
+  Project: https://github.com/Shadows-of-Fire/FastWorkbench
+  Upstream author: Brennan Ward (Shadows_of_Fire)
+  Upstream snapshot: branch 26.1, commit
+    1dd2f314b48e8210f4c40b5336b13dd0b93d3809
+  License: MIT
+
+The original copyright and MIT permission notice are preserved in LICENSE.
+

@@ -1,0 +1,43 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Minecraft ${{ matrix.minecraft }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - minecraft: 1.21.11
+            java: 21
+            directory: versions/1.21.11
+          - minecraft: "26.2"
+            java: 25
+            directory: .
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build and test
+        working-directory: ${{ matrix.directory }}
+        run: |
+          chmod +x gradlew
+          ./gradlew clean test build packageRelease --warning-mode=all --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BenchBoost-Forge-${{ matrix.minecraft }}
+          path: ${{ matrix.directory }}/release/*
+          if-no-files-found: error

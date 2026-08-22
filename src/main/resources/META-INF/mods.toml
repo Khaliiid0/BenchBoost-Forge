@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="MIT"
+issueTrackerURL="https://github.com/Khaliiid0/BenchBoost-Forge/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/Khaliiid0/BenchBoost-Forge"
+logoFile="benchboost.png"
+authors="Khalid Zaroual and BenchBoost contributors; based on FastWorkbench by Shadows_of_Fire"
+description='''BenchBoost is a standalone Forge crafting-performance optimizer.
+It caches recipe matches, coalesces duplicate grid updates, and performs safe batch crafting to reduce crafting-table and inventory recipe work.
+BenchBoost is an independent, unofficial continuation inspired by FastWorkbench. It does not require Placebo.'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

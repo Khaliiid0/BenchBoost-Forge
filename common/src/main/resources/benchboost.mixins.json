@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.khaliiid0.benchboost.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractContainerMenuInvoker",
+    "MixinAbstractCraftingMenu",
+    "MixinCraftingMenu",
+    "MixinInventoryMenu"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
